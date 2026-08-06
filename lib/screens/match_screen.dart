@@ -39,7 +39,7 @@ class _MatchScreenState extends State<MatchScreen> {
                     children: [
                       Image.asset("assets/Team A.jpeg",width: 150,height: 150,),
                       Text("TEAM A",style: TextStyle(fontSize: 20,color:Color(0xff3a72b2) ),),
-                      Text("$teamA",style: TextStyle(fontSize: 100, color:Colors.white ),),
+                      Text("$teamA",style: TextStyle(fontSize: 70, color:Colors.white ),),
                       ElevatedButton(onPressed:(){
                         setState(() {
                           teamA = teamA + 1 ;
@@ -81,7 +81,7 @@ class _MatchScreenState extends State<MatchScreen> {
                     children: [
                       Image.asset("assets/Team B.jpeg",width: 150,height: 150,),
                       Text("TEAM B",style: TextStyle(fontSize: 20,color:Color(0xff9e2424) ),),
-                      Text("$teamB",style: TextStyle(fontSize: 100, color:Colors.white ),),
+                      Text("$teamB",style: TextStyle(fontSize: 70, color:Colors.white ),),
                       ElevatedButton(onPressed:(){
                         setState(() {
                           teamB = teamB + 1 ;
